@@ -1,0 +1,8 @@
+# Dépendances et outils
+node_modules/
+.vercel/
+
+# Secrets (les clés sont dans les variables de Vercel, jamais ici)
+.env
+.env.*
+*.pem

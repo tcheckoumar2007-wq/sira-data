@@ -13,6 +13,14 @@
       "continue": true
     },
     {
+      "src": "/\\.well-known/assetlinks\\.json",
+      "dest": "/api/handler.js"
+    },
+    {
+      "src": "/[pP]/(.*)",
+      "dest": "/api/handler.js"
+    },
+    {
       "src": "/api/(.*)",
       "dest": "/api/handler.js"
     }
